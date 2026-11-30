@@ -2,6 +2,7 @@ const { h, gate, ok, fill, badge, more, fmt, link } = GD;
 const CW2 = GD.catWord, CC = GD.catCls;
 
 function measure(labs, maxW, xPos) {
+  if (window.I18N) labs.each(function () { this.textContent = window.I18N.t(this.textContent); });
   let wmax = 0;
   labs.each(function () { wmax = Math.max(wmax, this.getComputedTextLength()); });
   const ml = Math.min(Math.ceil(wmax) + (xPos || 0) + 10, maxW);

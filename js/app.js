@@ -24,7 +24,7 @@ GD.h = (tag, props, ...kids) => {
   return e;
 };
 GD.badge = (text, cls) => GD.h('span', { class: 'gd-badge ' + (cls || ''), text });
-GD.fmt = d3.format(',d');
+GD.fmt = (window.I18N && window.I18N.lang !== 'en' ? d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['', ''] }) : d3).format(',d');
 GD.tip = (box) => {
   const t = document.createElement('div'); t.className = 'gd-tip'; t.hidden = true; box.appendChild(t);
   return {

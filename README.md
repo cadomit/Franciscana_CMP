@@ -16,6 +16,8 @@ It is an evidence and assessment dashboard supporting the IWC Conservation Manag
 - legal instruments (laws, decrees, ordinances, resolutions, plans) that name *Pontoporia blainvillei* or its common names;
 - editorial notes on gaps and conflicts between sources.
 
+The page can be read in English, Portuguese or Spanish (buttons EN / PT / ES at the top, or `?lang=pt` / `?lang=es` in the address). Article titles, journal names and the official names of laws and protected areas stay in their original language.
+
 ## Viewing it
 
 The site is static, so no build step is needed.
@@ -31,6 +33,7 @@ The site is static, so no build step is needed.
 | `css/` | Design tokens (light and dark themes) and the page styles. |
 | `js/dash-runtime.js` | A small runtime that loads the data files, runs the calculations and redraws the charts and tables. |
 | `js/app.js`, `draw.js`, `map.js`, `sci.js`, `overview.js`, `legal.js`, `litdl.js` | Calculations, charts, map, tables and the "At a glance" cards. |
+| `js/i18n.js`, `js/i18n/pt.js`, `js/i18n/es.js` | Language switch and the Portuguese and Spanish dictionaries (`{ "English text": "translation" }`). |
 | `js/vendor/d3.min.js` | D3 v7.9.0 (ISC licence, see `d3.LICENSE`). |
 | `data/*.json` | Every figure, chart and table on the page comes from these files. |
 | `tools/` | The scripts that built the data files, and the PubMed metadata snapshot they used. |

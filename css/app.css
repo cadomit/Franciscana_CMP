@@ -177,3 +177,9 @@
 .gd-chart svg .gd-lit.oa.part{fill:var(--color-bg);stroke:color-mix(in srgb,var(--gd-a) 50%,var(--color-bg));stroke-dasharray:2 2}
 .gd-chart svg .gd-bar.pmpart{fill:color-mix(in srgb,var(--color-fg) 55%,transparent)}
 .gd-sw.pmpart{background:color-mix(in srgb,var(--color-fg) 55%,transparent);height:6px;vertical-align:1px}
+.gd-lang{display:inline-flex;gap:0;margin:0 0 10px;border:1px solid var(--color-border-line);border-radius:999px;overflow:hidden;background:var(--color-panel)}
+.gd-lang button{appearance:none;border:0;background:transparent;color:var(--color-fg-muted);font:inherit;font-size:var(--cds-font-size-caption);font-weight:600;letter-spacing:.04em;padding:5px 12px;min-height:32px;cursor:pointer}
+.gd-lang button+button{border-left:1px solid var(--color-border-line)}
+.gd-lang button[aria-pressed="true"]{background:var(--gd-a);color:#fff}
+.gd-lang button:hover:not([aria-pressed="true"]){color:var(--color-fg)}
+.gd-lang button:focus-visible{outline:2px solid var(--gd-a);outline-offset:-2px}
