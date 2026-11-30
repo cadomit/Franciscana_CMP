@@ -1,5 +1,7 @@
 # Franciscana_CMP
 
+**▶ Open the dashboard / Abrir o painel / Abrir el tablero: <https://cadomit.github.io/Franciscana_CMP/>** (English · [Português](https://cadomit.github.io/Franciscana_CMP/?lang=pt) · [Español](https://cadomit.github.io/Franciscana_CMP/?lang=es))
+
 This dashboard provides data visualizations for the Franciscana CMP, along with other information that supports conservation efforts.
 
 It is an evidence and assessment dashboard supporting the IWC Conservation Management Plan (CMP) for the franciscana dolphin, or toninha (*Pontoporia blainvillei*). It covers:
@@ -22,7 +24,8 @@ The page can be read in English, Portuguese or Spanish (buttons EN / PT / ES at 
 
 The site is static, so no build step is needed.
 
-- **GitHub Pages:** under *Settings → Pages*, choose *Deploy from a branch*, then the branch and the `/ (root)` folder.
+- **Online:** <https://cadomit.github.io/Franciscana_CMP/> (published with GitHub Pages from the `main` branch).
+- **GitHub Pages (for a copy):** under *Settings → Pages*, choose *Deploy from a branch*, then the branch and the `/ (root)` folder.
 - **Locally:** run `python3 -m http.server` in the repository folder and open <http://localhost:8000>. Opening `index.html` straight from disk does not work, because browsers block `fetch` of local files.
 
 ## How it works
