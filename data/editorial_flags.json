@@ -70,6 +70,13 @@
   "resolution": "Evidence counts combine PubMed and OpenAlex; OpenAlex records are listed separately."
  },
  {
+  "topic": "Off-target literature records",
+  "status": "Resolved",
+  "issue": "“Toninha(s)” is also a place name (the Toninhas dike, beach and cove in Ubatuba, SP; the Toninha seamount), a nickname, and in some texts the common name of other cetaceans (Delphinus, Tursiops, Phocoena, Inia). A review of every OpenAlex record on 30 Nov 2026 found 13 such works among the records listed, and one record whose title and abstract belong to different works.",
+  "action": "Keep the species filter and the list of reviewed exceptions in tools/build_openalex.py up to date when the snapshot is rerun.",
+  "resolution": "They were removed from the OpenAlex records, the annual series, the most-cited list and the evidence counts; a work is now kept only when it names Pontoporia, or the toninha or franciscana together with a cetacean word. Ten PubMed records of 1971–1978 saved without a title now show their titles."
+ },
+ {
   "topic": "Subspecies",
   "status": "Resolved",
   "issue": "The CMS COP15 documents name two subspecies, P. b. blainvillei and P. b. pukusi (FMA Ia).",

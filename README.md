@@ -42,7 +42,7 @@ The **Most recent PubMed records** table is fetched live from the NCBI E-utiliti
 
 Everything else is a dated snapshot of 15 November 2026: the SciSpace records, the PubMed counts and the evidence per action.
 
-To update the dashboard, edit or replace the files in `data/`, keeping the same field names. `tools/build_data.py` writes its output to `tools/data/` and reads `pm_all.json` from that folder. Copy `tools/pubmed_metadata_snapshot.json` there as `pm_all.json` before running it. `tools/build_legal_pa.py` writes `data/protected_areas.json` and `data/legal_instruments.json`; each row records which documents were read. `tools/mkmap.js` needs the npm packages `world-atlas@2.0.2` and `topojson-client@3.1.0`.
+To update the dashboard, edit or replace the files in `data/`, keeping the same field names. `tools/build_data.py` writes its output to `tools/data/` and reads `pm_all.json` from that folder. Copy `tools/pubmed_metadata_snapshot.json` there as `pm_all.json` before running it. `tools/build_legal_pa.py` writes `data/protected_areas.json` and `data/legal_instruments.json`; each row records which documents were read. `tools/mkmap.js` needs the npm packages `world-atlas@2.0.2` and `topojson-client@3.1.0`. `tools/build_openalex.py` keeps an OpenAlex work only when its title or abstract names *Pontoporia*, or the toninha or franciscana together with a cetacean word, because “toninha(s)” is also a place name (Ubatuba, SP), a nickname and, in some texts, the name of other cetaceans; the exceptions checked by hand (30 November 2026) are listed in the script. `tools/rematch_pubmed.py` re-matches the PubMed snapshot to the action topics without rebuilding the other files.
 
 ## Personal-data protection (LGPD)
 

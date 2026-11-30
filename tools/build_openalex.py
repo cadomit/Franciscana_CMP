@@ -64,15 +64,43 @@ for FILTER in FILTERS:
         page = page + 1 if d['results'] and page * 200 < d['meta']['count'] else None
 print('fetched', len(works))
 
-ON = re.compile(r'pontoporia|toninha|franciscana', re.I)
+# Species filter (reviewed on 30 November 2026). "Toninha(s)" is also a place name (the Toninhas dike,
+# beach and cove in Ubatuba, SP; the Toninha seamount), a nickname, and in Portugal, Angola and in some
+# texts the common name of other cetaceans (Delphinus, Tursiops, Phocoena, Inia). "Franciscana" is also
+# used for other things. A work is kept when its title or abstract names Pontoporia, or the franciscana
+# together with a dolphin word, or the toninha together with a cetacean word; the decisions below were
+# checked by reading each title and abstract.
 DOLPHIN = re.compile(r'dolphin|delf[ií]n|golfinho|cet[aá]ce|cetacean|marine mammal|mam[ií]fero', re.I)
+CETACEAN = re.compile(r'dolphin|delf[ií]n|golfinho|cet[aá]ce|cetacean|marine mammal|mam[ií]fero|odontocet|porpoise|boto|by-?catch|captura (acidental|incidental)|encalh|varamient|strand', re.I)
+# toninha named, but the work is about something else (another species, a place or a person)
+EXCLUDE = {
+    'W2150150771': '"toninhas" in Angola are common dolphins (Delphinus), not Pontoporia',
+    'W1865430427': 'rough-toothed dolphin paper; "toninha" used for Tursiops truncatus',
+    'W2109766963': 'fur seal pathology; "Projeto Toninhas" named only as a team',
+    'W4413612565': 'SALVE sheet for Inia geoffrensis; "toninha" as a Spanish name of Inia',
+    'W7224030028': 'global strandings; "toninha-comum" is Phocoena phocoena',
+    'W4240552621': 'education thesis; "Toninha" is a person in the acknowledgements',
+    # metadata error in OpenAlex: a title on cyanobacteria with the abstract of another work
+    # (cetacean-fishery interactions, already present as W7120367375)
+    'W7120649946': 'title and abstract belong to different works',
+}
+# toninha named without a cetacean word in the title or abstract, but the work is about the species
+INCLUDE = {
+    'W2545682037': 'Toninhas: ecologia, ameaças e conservação',
+    'W4404813441': 'Navegando com toninhas: environmental-education course about the species',
+}
+def on_target(wid, txt):
+    if wid in EXCLUDE: return False
+    if wid in INCLUDE or re.search(r'pontopori', txt, re.I): return True
+    if re.search(r'franciscana', txt, re.I) and DOLPHIN.search(txt): return True
+    return bool(re.search(r'toninha', txt, re.I) and CETACEAN.search(txt))
+
 recs = []
 for w in works:
     t = w.get('title') or ''
     a = abstract(w.get('abstract_inverted_index'))
     txt = t + ' ' + a
-    if not ON.search(txt): continue
-    if not re.search(r'pontoporia|toninha', txt, re.I) and not DOLPHIN.search(txt): continue   # "Franciscana" used for other things
+    if not on_target(w['id'].rsplit('/', 1)[-1], txt): continue
     src = ((w.get('primary_location') or {}).get('source') or {}).get('display_name') or ''
     pmid = ((w.get('ids') or {}).get('pmid') or '').rsplit('/', 1)[-1]
     recs.append(dict(openalex_id=w['id'].rsplit('/', 1)[-1], doi=(w.get('doi') or '').replace('https://doi.org/', ''), pmid=pmid,

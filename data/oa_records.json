@@ -504,18 +504,6 @@
   "matched_by": "abstract"
  },
  {
-  "openalex_id": "W7224030028",
-  "year": 2025,
-  "first_author": "Reuter",
-  "title": "Global biogeography and ecology of marine megafauna strandings",
-  "source": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
-  "type": "dissertation",
-  "doi": "",
-  "citations": 0,
-  "actions": "MON-1.3",
-  "matched_by": "title"
- },
- {
   "openalex_id": "W7117247436",
   "year": 2025,
   "first_author": "Jiménez et al.",
@@ -907,7 +895,7 @@
   "source": "The journal of cetacean research and management. Special issue",
   "type": "article",
   "doi": "10.47536/jcrm.v3i1.906",
-  "citations": 69,
+  "citations": 72,
   "actions": "RES-1.1, RES-1.2, MON-1.2, MON-1.6",
   "matched_by": "title and abstract"
  },
@@ -955,7 +943,7 @@
   "source": "The journal of cetacean research and management. Special issue",
   "type": "article",
   "doi": "10.47536/jcrm.v5i1.827",
-  "citations": 160,
+  "citations": 163,
   "actions": "RES-1.1, RES-1.2",
   "matched_by": "title and abstract"
  },
@@ -979,7 +967,7 @@
   "source": "The journal of cetacean research and management. Special issue",
   "type": "article",
   "doi": "10.47536/jcrm.v3i2.889",
-  "citations": 82,
+  "citations": 83,
   "actions": "RES-1.1, RES-1.2, MON-1.1, MON-1.2, MON-1.6, MON-2.1",
   "matched_by": "abstract"
  },
@@ -1375,7 +1363,7 @@
   "source": "Frontiers in Marine Science",
   "type": "article",
   "doi": "10.3389/fmars.2021.617956",
-  "citations": 74,
+  "citations": 75,
   "actions": "RES-1.1, RES-1.2, MON-1.1, MON-1.6, MON-1.8",
   "matched_by": "abstract"
  },
@@ -1471,7 +1459,7 @@
   "source": "Alcheringa An Australasian Journal of Palaeontology",
   "type": "article",
   "doi": "10.1080/03115518.2021.1966647",
-  "citations": 6,
+  "citations": 7,
   "actions": "",
   "matched_by": ""
  },
@@ -1495,7 +1483,7 @@
   "source": "Journal of the Marine Biological Association of the United Kingdom",
   "type": "article",
   "doi": "10.1017/s0025315421000217",
-  "citations": 12,
+  "citations": 13,
   "actions": "",
   "matched_by": ""
  },
@@ -1544,8 +1532,8 @@
   "type": "article",
   "doi": "10.1111/mms.12763",
   "citations": 17,
-  "actions": "MON-2.1",
-  "matched_by": "title"
+  "actions": "RES-1.1, RES-1.2, MON-2.1",
+  "matched_by": "title and abstract"
  },
  {
   "openalex_id": "W3088993652",
@@ -1892,7 +1880,7 @@
   "type": "dissertation",
   "doi": "",
   "citations": 0,
-  "actions": "MON-1.3, MON-2.1",
+  "actions": "MON-1.1, MON-1.2, MON-1.3, MON-2.1",
   "matched_by": "abstract"
  },
  {
@@ -2215,7 +2203,7 @@
   "source": "Mammalian Biology",
   "type": "article",
   "doi": "10.1016/j.mambio.2017.03.001",
-  "citations": 6,
+  "citations": 7,
   "actions": "",
   "matched_by": ""
  },
@@ -2227,7 +2215,7 @@
   "source": "Journal of Sea Research",
   "type": "article",
   "doi": "10.1016/j.seares.2017.05.008",
-  "citations": 34,
+  "citations": 36,
   "actions": "MON-2.1",
   "matched_by": "title"
  },
@@ -2304,6 +2292,18 @@
   "matched_by": ""
  },
  {
+  "openalex_id": "W7240110309",
+  "year": 2016,
+  "first_author": "Silveira",
+  "title": "Estimativa da abundância de mamíferos marinhos através da amostragem de distância com detecção imperfeita",
+  "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+  "type": "dissertation",
+  "doi": "",
+  "citations": 0,
+  "actions": "MON-1.6, MIT-2.1",
+  "matched_by": "title and abstract"
+ },
+ {
   "openalex_id": "W2413366040",
   "year": 2016,
   "first_author": "Negri et al.",
@@ -2311,7 +2311,7 @@
   "source": "New Zealand Journal of Marine and Freshwater Research",
   "type": "article",
   "doi": "10.1080/00288330.2016.1146308",
-  "citations": 13,
+  "citations": 14,
   "actions": "RES-1.1, RES-1.2",
   "matched_by": "title and abstract"
  },
@@ -2347,7 +2347,7 @@
   "source": "Marine Mammal Science",
   "type": "article",
   "doi": "10.1111/mms.12316",
-  "citations": 36,
+  "citations": 38,
   "actions": "RES-1.1, RES-1.2, MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -2384,8 +2384,8 @@
   "type": "dissertation",
   "doi": "",
   "citations": 0,
-  "actions": "MON-2.1, MON-2.2",
-  "matched_by": "title and abstract"
+  "actions": "MON-2.2",
+  "matched_by": "title"
  },
  {
   "openalex_id": "W2412190721",
@@ -2431,7 +2431,7 @@
   "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
   "type": "dissertation",
   "doi": "",
-  "citations": 7,
+  "citations": 8,
   "actions": "MON-2.1, MIT-2.1",
   "matched_by": "title"
  },
@@ -2443,7 +2443,7 @@
   "source": "Americanae (AECID Library)",
   "type": "dissertation",
   "doi": "",
-  "citations": 1,
+  "citations": 2,
   "actions": "MON-1.6, MON-1.7, MIT-2.1, PAC-1.1",
   "matched_by": "abstract"
  },
@@ -2493,18 +2493,6 @@
   "doi": "10.1017/s0025315415001095",
   "citations": 20,
   "actions": "MON-2.1",
-  "matched_by": "title and abstract"
- },
- {
-  "openalex_id": "W2109766963",
-  "year": 2015,
-  "first_author": "Costa‐Silva et al.",
-  "title": "Pneumonia instersticial parasitária associada à Parafilaroides sp em lobo-marinho subantártico (Arctocephalus tropicalis) no litoral de Santa Catarina",
-  "source": "Revista de Educação Continuada em Medicina Veterinária e Zootecnia do CRMV-SP",
-  "type": "article",
-  "doi": "",
-  "citations": 0,
-  "actions": "MON-2.2",
   "matched_by": "title and abstract"
  },
  {
@@ -2695,7 +2683,7 @@
   "source": "Journal of Vertebrate Paleontology",
   "type": "article",
   "doi": "10.1080/02724634.2013.743405",
-  "citations": 50,
+  "citations": 51,
   "actions": "",
   "matched_by": ""
  },
@@ -2731,7 +2719,7 @@
   "source": "Endangered Species Research",
   "type": "article",
   "doi": "10.3354/esr00503",
-  "citations": 53,
+  "citations": 54,
   "actions": "MON-1.1, MON-1.2, MIT-3.1",
   "matched_by": "title and abstract"
  },
@@ -2791,7 +2779,7 @@
   "source": "Marine Mammal Science",
   "type": "article",
   "doi": "10.1111/mms.12010",
-  "citations": 51,
+  "citations": 52,
   "actions": "",
   "matched_by": ""
  },
@@ -2815,7 +2803,7 @@
   "source": "Aquatic Mammals",
   "type": "article",
   "doi": "10.1578/am.39.1.2013.73",
-  "citations": 26,
+  "citations": 27,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -2827,7 +2815,7 @@
   "source": "Biota Neopropica/Biota Neotropica",
   "type": "article",
   "doi": "10.1590/s1676-06032013000300002",
-  "citations": 27,
+  "citations": 28,
   "actions": "MON-1.1",
   "matched_by": "abstract"
  },
@@ -2851,7 +2839,7 @@
   "source": "Journal of Vertebrate Paleontology",
   "type": "article",
   "doi": "10.1080/02724634.2012.629016",
-  "citations": 63,
+  "citations": 65,
   "actions": "",
   "matched_by": ""
  },
@@ -2995,7 +2983,7 @@
   "source": "Iheringia Série Zoologia",
   "type": "article",
   "doi": "10.1590/s0073-47212012000200003",
-  "citations": 72,
+  "citations": 73,
   "actions": "MON-2.1, MIT-2.1",
   "matched_by": "title and abstract"
  },
@@ -3007,7 +2995,7 @@
   "source": "Endangered Species Research",
   "type": "article",
   "doi": "10.3354/esr00464",
-  "citations": 199,
+  "citations": 203,
   "actions": "MON-1.1, MON-1.2, MIT-1.1, MIT-1.2",
   "matched_by": "title and abstract"
  },
@@ -3031,7 +3019,7 @@
   "source": "OpenGrey (Institut de l'Information Scientifique et Technique)",
   "type": "dissertation",
   "doi": "",
-  "citations": 10,
+  "citations": 11,
   "actions": "MON-1.1, MON-1.2, MIT-1.1, MIT-1.2, MIT-3.1",
   "matched_by": "title and abstract"
  },
@@ -3055,7 +3043,7 @@
   "source": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
   "type": "dissertation",
   "doi": "10.11606/d.41.2011.tde-23042012-143550",
-  "citations": 8,
+  "citations": 9,
   "actions": "MON-2.1",
   "matched_by": "title"
  },
@@ -3127,7 +3115,7 @@
   "source": "Journal of the Marine Biological Association of the United Kingdom",
   "type": "article",
   "doi": "10.1017/s0025315409991482",
-  "citations": 69,
+  "citations": 70,
   "actions": "MON-1.6, MON-1.7, MIT-1.1, MIT-1.2",
   "matched_by": "title and abstract"
  },
@@ -3163,7 +3151,7 @@
   "source": "Ocean and Coastal Research",
   "type": "article",
   "doi": "10.1590/s1679-87592010000200004",
-  "citations": 76,
+  "citations": 77,
   "actions": "",
   "matched_by": ""
  },
@@ -3175,7 +3163,7 @@
   "source": "Atlântica",
   "type": "article",
   "doi": "10.5088/atl.2010.32.2.183",
-  "citations": 23,
+  "citations": 24,
   "actions": "MON-1.1, MON-1.2, MON-1.3, MIT-2.1",
   "matched_by": "title and abstract"
  },
@@ -3240,18 +3228,6 @@
   "matched_by": ""
  },
  {
-  "openalex_id": "W4240552621",
-  "year": 2010,
-  "first_author": "Santos",
-  "title": "Michel Serres: a possível nova hominescência e os desafios para a educação do homem contemporanêo",
-  "source": "",
-  "type": "dissertation",
-  "doi": "10.47749/t/unicamp.2010.775116",
-  "citations": 1,
-  "actions": "",
-  "matched_by": ""
- },
- {
   "openalex_id": "W2302051446",
   "year": 2010,
   "first_author": "Souza",
@@ -3295,7 +3271,7 @@
   "source": "",
   "type": "article",
   "doi": "",
-  "citations": 6,
+  "citations": 7,
   "actions": "MON-1.1, MON-1.2",
   "matched_by": "title"
  },
@@ -3319,7 +3295,7 @@
   "source": "Marine Mammal Science",
   "type": "article",
   "doi": "10.1111/j.1748-7692.2009.00313.x",
-  "citations": 82,
+  "citations": 83,
   "actions": "RES-1.1, RES-1.2, MON-1.2, MON-1.6",
   "matched_by": "title and abstract"
  },
@@ -3348,18 +3324,6 @@
   "matched_by": "title and abstract"
  },
  {
-  "openalex_id": "W2150150771",
-  "year": 2009,
-  "first_author": "Vieira et al.",
-  "title": "Captures of “toninhas” in Angola during the 20th century",
-  "source": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
-  "type": "report",
-  "doi": "",
-  "citations": 1,
-  "actions": "MON-1.1",
-  "matched_by": "abstract"
- },
- {
   "openalex_id": "W2059599662",
   "year": 2009,
   "first_author": "Bittar et al.",
@@ -3367,7 +3331,7 @@
   "source": "Zoologia (Curitiba)",
   "type": "article",
   "doi": "10.1590/s1984-46702009000200023",
-  "citations": 58,
+  "citations": 61,
   "actions": "MON-2.1",
   "matched_by": "title"
  },
@@ -3403,7 +3367,7 @@
   "source": "Journal of the Marine Biological Association of the United Kingdom",
   "type": "article",
   "doi": "10.1017/s002531540900054x",
-  "citations": 81,
+  "citations": 85,
   "actions": "MIT-2.1, MIT-2.2, MIT-2.3",
   "matched_by": "abstract"
  },
@@ -3427,7 +3391,7 @@
   "source": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
   "type": "dissertation",
   "doi": "10.11606/t.21.2009.tde-29042010-171040",
-  "citations": 27,
+  "citations": 29,
   "actions": "RES-1.1, RES-1.2, MON-1.1, MON-1.2, MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -3499,7 +3463,7 @@
   "source": "Ocean and Coastal Research",
   "type": "article",
   "doi": "10.1590/s1679-87592009000100006",
-  "citations": 36,
+  "citations": 38,
   "actions": "",
   "matched_by": ""
  },
@@ -3511,7 +3475,7 @@
   "source": "Journal of the Brazilian Chemical Society",
   "type": "article",
   "doi": "10.1590/s0103-50532009000200008",
-  "citations": 49,
+  "citations": 50,
   "actions": "MON-2.2",
   "matched_by": "title"
  },
@@ -3559,7 +3523,7 @@
   "source": "Revista Brasileira de Zoologia",
   "type": "article",
   "doi": "10.1590/s0101-81752008000300003",
-  "citations": 58,
+  "citations": 59,
   "actions": "MON-1.6, MIT-2.1",
   "matched_by": "title and abstract"
  },
@@ -3643,7 +3607,7 @@
   "source": "Americanae (AECID Library)",
   "type": "dissertation",
   "doi": "",
-  "citations": 8,
+  "citations": 9,
   "actions": "MON-1.1, MON-1.2, MON-1.6, MIT-1.1, MIT-1.2, MIT-2.4, MIT-3.2, PAC-1.1",
   "matched_by": "title and abstract"
  },
@@ -3667,7 +3631,7 @@
   "source": "Ocean and Coastal Research",
   "type": "article",
   "doi": "10.1590/s1679-87592007000300002",
-  "citations": 28,
+  "citations": 32,
   "actions": "MON-2.2",
   "matched_by": "title"
  },
@@ -3691,7 +3655,7 @@
   "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
   "type": "dissertation",
   "doi": "",
-  "citations": 26,
+  "citations": 28,
   "actions": "MON-1.1, MON-1.2, MON-1.6, MON-2.1, MIT-2.1",
   "matched_by": "abstract"
  },
@@ -3775,7 +3739,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00117",
-  "citations": 11,
+  "citations": 12,
   "actions": "",
   "matched_by": ""
  },
@@ -3811,7 +3775,7 @@
   "source": "Americanae (AECID Library)",
   "type": "article",
   "doi": "",
-  "citations": 4,
+  "citations": 5,
   "actions": "MON-1.1, MON-1.2, MON-2.2",
   "matched_by": "abstract"
  },
@@ -3835,7 +3799,7 @@
   "source": "",
   "type": "article",
   "doi": "",
-  "citations": 5,
+  "citations": 6,
   "actions": "MON-1.3",
   "matched_by": "abstract"
  },
@@ -3919,7 +3883,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00092",
-  "citations": 9,
+  "citations": 10,
   "actions": "",
   "matched_by": ""
  },
@@ -3955,7 +3919,7 @@
   "source": "ePrints Soton (University of Southampton)",
   "type": "dissertation",
   "doi": "",
-  "citations": 31,
+  "citations": 32,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4003,20 +3967,8 @@
   "source": "Revista Brasileira de Zoologia",
   "type": "article",
   "doi": "10.1590/s0101-81752005000300032",
-  "citations": 68,
+  "citations": 70,
   "actions": "MIT-2.1",
-  "matched_by": "abstract"
- },
- {
-  "openalex_id": "W1555283447",
-  "year": 2005,
-  "first_author": "Pivetta",
-  "title": "Uma contribuição ao estudo do fresamento de aço endurecido com fresa de topo esferico",
-  "source": "",
-  "type": "dissertation",
-  "doi": "10.47749/t/unicamp.2005.361820",
-  "citations": 5,
-  "actions": "MON-2.1",
   "matched_by": "abstract"
  },
  {
@@ -4027,7 +3979,7 @@
   "source": "Biociencias (Porto Alegre)",
   "type": "article",
   "doi": "",
-  "citations": 9,
+  "citations": 10,
   "actions": "MON-2.2",
   "matched_by": "title and abstract"
  },
@@ -4051,7 +4003,7 @@
   "source": "Ibis",
   "type": "article",
   "doi": "10.1111/j.1474-919x.2004.00277.x",
-  "citations": 97,
+  "citations": 98,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4087,7 +4039,7 @@
   "source": "Aquatic Mammals",
   "type": "article",
   "doi": "10.1578/am.30.2.2004.311",
-  "citations": 19,
+  "citations": 20,
   "actions": "",
   "matched_by": ""
  },
@@ -4111,7 +4063,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00035",
-  "citations": 75,
+  "citations": 76,
   "actions": "MON-1.1, MON-1.2",
   "matched_by": "title and abstract"
  },
@@ -4135,7 +4087,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00034",
-  "citations": 67,
+  "citations": 71,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4159,7 +4111,7 @@
   "source": "",
   "type": "article",
   "doi": "",
-  "citations": 83,
+  "citations": 84,
   "actions": "",
   "matched_by": ""
  },
@@ -4171,7 +4123,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00013",
-  "citations": 68,
+  "citations": 69,
   "actions": "MON-2.2",
   "matched_by": "title"
  },
@@ -4195,7 +4147,7 @@
   "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
   "type": "article",
   "doi": "",
-  "citations": 60,
+  "citations": 62,
   "actions": "MON-2.1",
   "matched_by": "abstract"
  },
@@ -4219,7 +4171,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00016",
-  "citations": 9,
+  "citations": 8,
   "actions": "",
   "matched_by": ""
  },
@@ -4231,7 +4183,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00012",
-  "citations": 108,
+  "citations": 110,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4255,7 +4207,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00020",
-  "citations": 57,
+  "citations": 56,
   "actions": "MON-1.1, MON-1.2",
   "matched_by": "title and abstract"
  },
@@ -4267,7 +4219,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00019",
-  "citations": 65,
+  "citations": 67,
   "actions": "MON-1.1, MON-1.2",
   "matched_by": "title"
  },
@@ -4291,7 +4243,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00017",
-  "citations": 41,
+  "citations": 42,
   "actions": "RES-1.1, RES-1.2, MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4315,7 +4267,7 @@
   "source": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
   "type": "dissertation",
   "doi": "10.11606/d.21.2002.tde-17032002-115002",
-  "citations": 42,
+  "citations": 45,
   "actions": "MON-2.2",
   "matched_by": "title and abstract"
  },
@@ -4327,7 +4279,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00015",
-  "citations": 26,
+  "citations": 27,
   "actions": "RES-1.1, RES-1.2, MON-2.2",
   "matched_by": "title and abstract"
  },
@@ -4411,7 +4363,7 @@
   "source": "Mammalia",
   "type": "article",
   "doi": "10.1515/mamm.2002.66.2.231",
-  "citations": 50,
+  "citations": 51,
   "actions": "MON-2.1",
   "matched_by": "title"
  },
@@ -4435,7 +4387,7 @@
   "source": "Bulletin of Marine Science",
   "type": "article",
   "doi": "",
-  "citations": 49,
+  "citations": 52,
   "actions": "MON-1.1, MON-1.6, MON-1.9",
   "matched_by": "title and abstract"
  },
@@ -4447,7 +4399,7 @@
   "source": "Latin American Journal of Aquatic Mammals",
   "type": "article",
   "doi": "10.5597/lajam00014",
-  "citations": 42,
+  "citations": 43,
   "actions": "MON-2.2",
   "matched_by": "title"
  },
@@ -4471,7 +4423,7 @@
   "source": "Molecular Ecology Notes",
   "type": "article",
   "doi": "10.1046/j.1471-8278.2001.00065.x",
-  "citations": 133,
+  "citations": 134,
   "actions": "RES-1.1, RES-1.2",
   "matched_by": "title and abstract"
  },
@@ -4507,7 +4459,7 @@
   "source": "Revista Brasileira de Zoologia",
   "type": "article",
   "doi": "10.1590/s0101-81752001000300008",
-  "citations": 32,
+  "citations": 34,
   "actions": "",
   "matched_by": ""
  },
@@ -4519,7 +4471,7 @@
   "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
   "type": "dissertation",
   "doi": "",
-  "citations": 11,
+  "citations": 12,
   "actions": "MON-1.1, MON-1.2, MON-1.3, MON-2.1, MIT-2.1",
   "matched_by": "title and abstract"
  },
@@ -4531,7 +4483,7 @@
   "source": "Marine Mammal Science",
   "type": "article",
   "doi": "10.1111/j.1748-7692.2000.tb00901.x",
-  "citations": 91,
+  "citations": 92,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4543,7 +4495,7 @@
   "source": "",
   "type": "article",
   "doi": "",
-  "citations": 107,
+  "citations": 110,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4555,7 +4507,7 @@
   "source": "Biotemas",
   "type": "article",
   "doi": "",
-  "citations": 12,
+  "citations": 14,
   "actions": "",
   "matched_by": ""
  },
@@ -4615,7 +4567,7 @@
   "source": "The journal of cetacean research and management. Special issue",
   "type": "article",
   "doi": "10.47536/jcrm.v1i2.465",
-  "citations": 34,
+  "citations": 36,
   "actions": "MON-1.1, MON-1.2, MON-1.3",
   "matched_by": "title and abstract"
  },
@@ -4627,7 +4579,7 @@
   "source": "Brazilian Archives of Biology and Technology",
   "type": "article",
   "doi": "10.1590/s1516-89131998000300004",
-  "citations": 76,
+  "citations": 79,
   "actions": "",
   "matched_by": ""
  },
@@ -4639,7 +4591,7 @@
   "source": "Marine Mammal Science",
   "type": "article",
   "doi": "10.1111/j.1748-7692.1998.tb00768.x",
-  "citations": 181,
+  "citations": 184,
   "actions": "",
   "matched_by": ""
  },
@@ -4651,7 +4603,7 @@
   "source": "Canadian Journal of Zoology",
   "type": "article",
   "doi": "10.1139/z98-099",
-  "citations": 97,
+  "citations": 99,
   "actions": "RES-1.1, RES-1.2",
   "matched_by": "title and abstract"
  },
@@ -4663,20 +4615,8 @@
   "source": "South African Journal of Marine Science",
   "type": "article",
   "doi": "10.2989/025776198784126629",
-  "citations": 48,
+  "citations": 49,
   "actions": "MON-2.1",
-  "matched_by": "abstract"
- },
- {
-  "openalex_id": "W1865430427",
-  "year": 1998,
-  "first_author": "Lodi et al.",
-  "title": "o GOLFINHO-DE-DENTES-RUGOSOS (STENO BREDANENSIS) NO BRASIL",
-  "source": "Títulos não-correntes",
-  "type": "article",
-  "doi": "",
-  "citations": 16,
-  "actions": "MON-1.1, MON-1.2, MON-1.3",
   "matched_by": "abstract"
  },
  {
@@ -4688,18 +4628,6 @@
   "type": "article",
   "doi": "",
   "citations": 15,
-  "actions": "",
-  "matched_by": ""
- },
- {
-  "openalex_id": "W2615231332",
-  "year": 1995,
-  "first_author": "Mahiques",
-  "title": "Dinâmica sedimentar atual nas enseadas da região de Ubatuba, estado de São Paulo",
-  "source": "Boletim do Instituto Oceanográfico",
-  "type": "article",
-  "doi": "10.1590/s0373-55241995000200003",
-  "citations": 125,
   "actions": "",
   "matched_by": ""
  },
@@ -4723,7 +4651,7 @@
   "source": "Mammalia",
   "type": "article",
   "doi": "10.1515/mamm.1995.59.3.427",
-  "citations": 55,
+  "citations": 56,
   "actions": "",
   "matched_by": ""
  },
@@ -4735,7 +4663,7 @@
   "source": "Canadian Journal of Zoology",
   "type": "article",
   "doi": "10.1139/z94-094",
-  "citations": 50,
+  "citations": 52,
   "actions": "",
   "matched_by": ""
  },
@@ -4747,7 +4675,7 @@
   "source": "Biodiversity Heritage Library (Smithsonian Institution)",
   "type": "article",
   "doi": "10.5281/zenodo.16120883",
-  "citations": 24,
+  "citations": 25,
   "actions": "RES-1.1, RES-1.2",
   "matched_by": "title"
  },
@@ -4771,7 +4699,7 @@
   "source": "Biotemas",
   "type": "article",
   "doi": "",
-  "citations": 52,
+  "citations": 53,
   "actions": "",
   "matched_by": ""
  },
@@ -4783,7 +4711,7 @@
   "source": "Biotemas",
   "type": "article",
   "doi": "",
-  "citations": 43,
+  "citations": 44,
   "actions": "MON-1.1, MON-1.2",
   "matched_by": "title and abstract"
  },
@@ -4795,7 +4723,7 @@
   "source": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
   "type": "dissertation",
   "doi": "10.11606/d.21.1990.tde-06012010-152527",
-  "citations": 36,
+  "citations": 38,
   "actions": "MON-2.1, MON-2.2",
   "matched_by": "abstract"
  },
@@ -4843,19 +4771,7 @@
   "source": "",
   "type": "article",
   "doi": "",
-  "citations": 39,
-  "actions": "",
-  "matched_by": ""
- },
- {
-  "openalex_id": "W4318261311",
-  "year": 1983,
-  "first_author": "Roquetti et al.",
-  "title": "Estudo preliminar do plâncton marinho para avaliação do impacto do lançamento de esgotos pelo emissário submarino da Praia das Toninhas (Ubatuba-SP)",
-  "source": "Revista DAE",
-  "type": "article",
-  "doi": "",
-  "citations": 0,
+  "citations": 40,
   "actions": "",
   "matched_by": ""
  },
@@ -4867,7 +4783,7 @@
   "source": "Journal of Zoology",
   "type": "article",
   "doi": "10.1111/j.1469-7998.1981.tb01504.x",
-  "citations": 55,
+  "citations": 57,
   "actions": "MON-2.1",
   "matched_by": "title and abstract"
  },
@@ -4896,18 +4812,6 @@
   "matched_by": ""
  },
  {
-  "openalex_id": "W1538369919",
-  "year": 1980,
-  "first_author": "Gomes et al.",
-  "title": "Some geochemical features of the toninhas dike, ubatuba, state of sao paulo, brazil",
-  "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
-  "type": "article",
-  "doi": "",
-  "citations": 6,
-  "actions": "",
-  "matched_by": ""
- },
- {
   "openalex_id": "W2756391910",
   "year": 1979,
   "first_author": "Kasuya et al.",
@@ -4915,21 +4819,9 @@
   "source": "",
   "type": "article",
   "doi": "",
-  "citations": 96,
+  "citations": 97,
   "actions": "MON-2.1",
   "matched_by": "title"
- },
- {
-  "openalex_id": "W3092287032",
-  "year": 1979,
-  "first_author": "Gomes et al.",
-  "title": "Mineralogia do dique de Toninhas, Ubatuba, litoral norte do Estado de São Paulo: piroxênios",
-  "source": "",
-  "type": "article",
-  "doi": "",
-  "citations": 4,
-  "actions": "",
-  "matched_by": ""
  },
  {
   "openalex_id": "W885964544",
@@ -4963,7 +4855,7 @@
   "source": "",
   "type": "dissertation",
   "doi": "",
-  "citations": 3,
+  "citations": 4,
   "actions": "MON-2.1",
   "matched_by": "title"
  },
@@ -4975,21 +4867,9 @@
   "source": "Journal of the Fisheries Research Board of Canada",
   "type": "article",
   "doi": "10.1139/f75-127",
-  "citations": 53,
+  "citations": 55,
   "actions": "MON-2.1",
   "matched_by": "abstract"
- },
- {
-  "openalex_id": "W2915856424",
-  "year": 1974,
-  "first_author": "Gomes",
-  "title": "MINERALOGIA DO DIQUE DE TONINHAS, UBATUBA, LITORAL NORTE DO ESTADO DE SÃO PAULO: FELDSPATOS",
-  "source": "Revista Brasileira de Geociências",
-  "type": "article",
-  "doi": "10.25249/0375-7536.19748087",
-  "citations": 3,
-  "actions": "",
-  "matched_by": ""
  },
  {
   "openalex_id": "W1969543187",
@@ -5000,30 +4880,6 @@
   "type": "article",
   "doi": "10.1515/mamm.1974.38.3.449",
   "citations": 18,
-  "actions": "",
-  "matched_by": ""
- },
- {
-  "openalex_id": "W3092208978",
-  "year": 1973,
-  "first_author": "Gomes",
-  "title": "Comportamento dos feldspatos do dique de diabásico de Toninhas, Ubatuba, SP",
-  "source": "",
-  "type": "article",
-  "doi": "",
-  "citations": 2,
-  "actions": "",
-  "matched_by": ""
- },
- {
-  "openalex_id": "W2599320077",
-  "year": 1953,
-  "first_author": "Franco",
-  "title": "Scolecita, Rio Pelotas, RS",
-  "source": "Boletim da Faculdade de Filosofia Ciências e Letras da Universidade de São Paulo Mineralogia",
-  "type": "article",
-  "doi": "10.11606/bmffclusp.v0i12.121354",
-  "citations": 2,
   "actions": "",
   "matched_by": ""
  },
@@ -5071,7 +4927,7 @@
   "source": "The Transactions of the Zoological Society of London",
   "type": "article",
   "doi": "10.1111/j.1096-3642.1867.tb00572.x",
-  "citations": 174,
+  "citations": 175,
   "actions": "",
   "matched_by": ""
  }

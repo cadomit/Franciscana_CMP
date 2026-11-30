@@ -9,11 +9,11 @@
    "topic": "Population structure",
    "label": "Population structure",
    "rule": "Title, keywords or MeSH: population structure | phylogeograph | management unit | \\bstocks?\\b | genetic (structure | diversity | differentiation) | mitochondrial | microsatellite | genetic. Abstract: population structure | phylogeograph | management unit | \\bstocks?\\b | genetic (structure | diversity | differentiation) | mitochondrial | microsatellite",
-   "count_pubmed": 25,
+   "count_pubmed": 26,
    "measured": true,
-   "pmids": "41641744;26221960;25052760;24497928;23743272;35764182;34798738;33725282;33674924;33296067;28193458;28035267;26262593;26226365;22013080;21864713;21616509;21179542;20465582;21564703;16046150;15980967;15476836;11296868;9057690",
-   "count_oa": 50,
-   "count": 75
+   "pmids": "41641744;26221960;25052760;24497928;23743272;35764182;34798738;33725282;33674924;33296067;28193458;28035267;26262593;26226365;22013080;21864713;21616509;21179542;20465582;21564703;16046150;15980967;15476836;11296868;9057690;1205235",
+   "count_oa": 51,
+   "count": 77
   },
   {
    "id": "RES-1.2",
@@ -21,11 +21,11 @@
    "topic": "Population structure",
    "label": "Population structure",
    "rule": "Title, keywords or MeSH: population structure | phylogeograph | management unit | \\bstocks?\\b | genetic (structure | diversity | differentiation) | mitochondrial | microsatellite | genetic. Abstract: population structure | phylogeograph | management unit | \\bstocks?\\b | genetic (structure | diversity | differentiation) | mitochondrial | microsatellite",
-   "count_pubmed": 25,
+   "count_pubmed": 26,
    "measured": true,
-   "pmids": "41641744;26221960;25052760;24497928;23743272;35764182;34798738;33725282;33674924;33296067;28193458;28035267;26262593;26226365;22013080;21864713;21616509;21179542;20465582;21564703;16046150;15980967;15476836;11296868;9057690",
-   "count_oa": 50,
-   "count": 75
+   "pmids": "41641744;26221960;25052760;24497928;23743272;35764182;34798738;33725282;33674924;33296067;28193458;28035267;26262593;26226365;22013080;21864713;21616509;21179542;20465582;21564703;16046150;15980967;15476836;11296868;9057690;1205235",
+   "count_oa": 51,
+   "count": 77
   },
   {
    "id": "RES-2.1",
@@ -47,8 +47,8 @@
    "count_pubmed": 9,
    "measured": true,
    "pmids": "41875711;39199971;24497928;37222356;30361482;26871703;21179542;15476836;15025172",
-   "count_oa": 84,
-   "count": 93
+   "count_oa": 83,
+   "count": 92
   },
   {
    "id": "MON-1.2",
@@ -71,8 +71,8 @@
    "count_pubmed": 11,
    "measured": true,
    "pmids": "42795497;41875711;40607533;39409711;39032751;23993648;37222356;32765175;26871703;21554836;21166317",
-   "count_oa": 58,
-   "count": 69
+   "count_oa": 56,
+   "count": 67
   },
   {
    "id": "MON-1.4",
@@ -105,8 +105,8 @@
    "count_pubmed": 1,
    "measured": true,
    "pmids": "29534086",
-   "count_oa": 30,
-   "count": 31
+   "count_oa": 31,
+   "count": 32
   },
   {
    "id": "MON-1.7",
@@ -150,10 +150,10 @@
    "topic": "Life history",
    "label": "Life history",
    "rule": "Title, keywords or MeSH: \\bage\\b | growth | reproduct | maturity | life history | diet | feeding | stomach content | prey | ontogen. Abstract: age estimat | growth layer | sexual maturity | reproductive parameter | stomach content",
-   "count_pubmed": 26,
+   "count_pubmed": 28,
    "measured": true,
-   "pmids": "41641744;39409711;39097262;38885576;38473047;25256299;25052760;24746357;24700648;24467859;23993648;23016984;22796891;22406424;36577309;33319356;31179979;30361482;29562941;28322211;27909926;27593348;21166317;19931871;10959112;9057690",
-   "count_oa": 90,
+   "pmids": "41641744;39409711;39097262;38885576;38473047;25256299;25052760;24746357;24700648;24467859;23993648;23016984;22796891;22406424;36577309;33319356;31179979;30361482;29562941;28322211;27909926;27593348;21166317;19931871;10959112;9057690;1205235;5581374",
+   "count_oa": 88,
    "count": 116
   },
   {
@@ -165,8 +165,8 @@
    "count_pubmed": 69,
    "measured": true,
    "pmids": "42837937;42795497;41875711;41690502;40967705;40607533;39613520;39409711;39097262;39032751;38885576;38822880;38735171;37987585;25824116;25256299;24954561;24746357;24467859;23993648;23827355;23743272;23627728;23016984;22797349;22796891;37793446;37510576;40303693;36195158;35764182;35526646;34972839;34798738;34426300;34134375;33411986;32275533;31179979;30980699;29858624;29776612;29524899;28322211;27909926;27593348;27210558;27038210;26871703;26552541;26262593;22304998;22014918;21864713;21726890;21616509;21592686;21554836;21491037;21166317;20699191;19931871;18329769;18295806;17669475;15476836;15025172;9057690;7973603",
-   "count_oa": 56,
-   "count": 125
+   "count_oa": 55,
+   "count": 124
   },
   {
    "id": "MIT-1.1",
@@ -201,8 +201,8 @@
    "count_pubmed": 7,
    "measured": true,
    "pmids": "25014918;35526646;34852630;34798738;34426300;32765175;28372148",
-   "count_oa": 41,
-   "count": 48
+   "count_oa": 42,
+   "count": 49
   },
   {
    "id": "MIT-2.2",
@@ -288,7 +288,7 @@
    "count": null
   }
  ],
- "baseline_oa": 423,
- "retrieved_oa": "2026-11-27",
+ "baseline_oa": 411,
+ "retrieved_oa": "2026-11-30",
  "note_oa": "OpenAlex records not in PubMed (by PMID, DOI or normalised title), matched with the same topic rules (title; specific phrases in the abstract)."
 }
