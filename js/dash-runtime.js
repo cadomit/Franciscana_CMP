@@ -20,7 +20,6 @@
     pubmed_years: 'data/pubmed_year_counts.json',
     evidence_counts: 'data/evidence_counts.json',
     pubmed_records: 'data/pubmed_records.json',
-    most_cited: 'data/most_cited.json',
     flags: 'data/editorial_flags.json',
     map_base: 'data/basemap_countries.json',
     map_layers: 'data/map_layers.json',

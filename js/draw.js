@@ -280,10 +280,6 @@ dash.draw('rec_count', (el) => {
   if (q) rows = rows.filter((r) => (r.title + ' ' + r.year + ' ' + (r.first_author || '') + ' ' + r.journal).toLowerCase().includes(q));
   el.textContent = 'Showing ' + rows.length + ' of ' + g[0].length + ' records';
 });
-dash.draw('cited_body', (tb) => {
-  const g = gate(tb, 'most_cited'); if (!g) return;
-  fill(tb, g[0], [{ cls: 'nw', f: (r) => String(r.year) }, { cls: 'nw', f: (r) => r.first_author || '' }, { cls: 'wide', f: (r) => r.title }, { f: (r) => r.journal }, { cls: 'num', f: (r) => String(r.citations) }, { cls: 'nw', f: (r) => (r.doi ? link(r.doi, 'DOI') : '') }]);
-});
 dash.draw('pm_body', (tb) => {
   const g = gate(tb, 'pubmed_live'); if (!g) return;
   fill(tb, g[0], [{ cls: 'nw', f: (r) => r.date }, { cls: 'nw', f: (r) => r.first_author || '' }, { cls: 'wide', f: (r) => r.title }, { f: (r) => r.journal }, { cls: 'nw', f: (r) => (r.doi ? link('https://doi.org/' + r.doi, 'DOI') : '') }]);

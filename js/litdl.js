@@ -4,19 +4,18 @@
    Files are built in the browser and saved directly; nothing is sent to any server. */
 (() => {
   const T = (x) => (window.I18N ? window.I18N.t(x) : x);
-  const COLS = ['list', 'year', 'date', 'first_author', 'title', 'venue', 'citations', 'theme', 'actions', 'link'];
-  const HEAD = ['List', 'Year', 'Date', 'First author (et al.)', 'Title', 'Journal or venue', 'Citations', 'Theme', 'Matched CMP actions', 'Link'];
+  const COLS = ['list', 'year', 'date', 'first_author', 'title', 'venue', 'type', 'actions', 'link'];
+  const HEAD = ['List', 'Year', 'Date', 'First author (et al.)', 'Title', 'Journal or venue', 'Type', 'Matched CMP actions', 'Link'];
   const doiLink = (d) => (!d ? '' : /^https?:/.test(d) ? d : 'https://doi.org/' + d);
   const rowsNow = (which) => {
-    const pm = GD.ok('pubmed_live') || [], sc = GD.ok('scispace_live') || [], mc = GD.ok('most_cited') || [], pr = GD.ok('pubmed_records') || [], oa = GD.ok('oa_records') || [];
+    const pm = GD.ok('pubmed_live') || [], sc = GD.ok('scispace_live') || [], pr = GD.ok('pubmed_records') || [], oa = GD.ok('oa_records') || [];
     const lists = {
-      recent: pm.map((r) => ({ list: T('PubMed (most recent)'), year: String(r.date || '').slice(0, 4), date: r.date || '', first_author: r.first_author || '', title: r.title || '', venue: r.journal || '', citations: '', theme: '', actions: '', link: doiLink(r.doi) || (r.pmid ? 'https://pubmed.ncbi.nlm.nih.gov/' + r.pmid + '/' : '') })),
-      scispace: sc.map((r) => ({ list: T('SciSpace (since 2015)'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.venue || '', citations: r.citations ? String(r.citations) : '', theme: r.theme || '', actions: '', link: r.url || '' })),
-      cited: mc.map((r) => ({ list: T('Most-cited works (OpenAlex)'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.journal || '', citations: String(r.citations == null ? '' : r.citations), theme: '', actions: '', link: doiLink(r.doi) })),
-      records: pr.filter((r) => r.title).map((r) => ({ list: T('PubMed records behind the evidence counts'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.journal || '', citations: '', theme: '', actions: r.actions || '', link: doiLink(r.doi) || 'https://pubmed.ncbi.nlm.nih.gov/' + r.pmid + '/' }))
+      recent: pm.map((r) => ({ list: T('PubMed (most recent)'), year: String(r.date || '').slice(0, 4), date: r.date || '', first_author: r.first_author || '', title: r.title || '', venue: r.journal || '', type: '', actions: '', link: doiLink(r.doi) || (r.pmid ? 'https://pubmed.ncbi.nlm.nih.gov/' + r.pmid + '/' : '') })),
+      scispace: sc.map((r) => ({ list: T('SciSpace (since 2015)'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.venue || '', type: '', actions: '', link: doiLink(r.doi) })),
+      records: pr.filter((r) => r.title).map((r) => ({ list: T('PubMed records behind the evidence counts'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.journal || '', type: '', actions: r.actions || '', link: doiLink(r.doi) || 'https://pubmed.ncbi.nlm.nih.gov/' + r.pmid + '/' }))
     };
-    lists.openalex = oa.map((r) => ({ list: T('OpenAlex records not in PubMed'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.source || '', citations: r.citations ? String(r.citations) : '', theme: r.type || '', actions: r.actions || '', link: r.doi ? 'https://doi.org/' + r.doi : 'https://openalex.org/' + r.openalex_id }));
-    return which === 'all' ? [...lists.recent, ...lists.scispace, ...lists.cited, ...lists.records, ...lists.openalex] : lists[which] || [];
+    lists.openalex = oa.map((r) => ({ list: T('OpenAlex records not in PubMed'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.source || '', type: r.type || '', actions: r.actions || '', link: r.doi ? 'https://doi.org/' + r.doi : 'https://openalex.org/' + r.openalex_id }));
+    return which === 'all' ? [...lists.recent, ...lists.scispace, ...lists.records, ...lists.openalex] : lists[which] || [];
   };
   const today = () => new Date().toISOString().slice(0, 10);
   const NOTE = 'Only the first author\'s surname is shown, followed by "et al."; no other author or personal data is included (LGPD, Lei 13.709/2018). Use the DOI or PubMed link to consult each publication.';
@@ -49,7 +48,7 @@
     let current = null;
     rows.forEach((r) => {
       if (r.list !== current) { current = r.list; if (y < M + LH * 4) newPage(); y -= 4; text(M, y, current, true); y -= LH + 2; header(); }
-      const extra = [r.citations ? r.citations + ' cit.' : '', r.actions ? T('Actions:') + ' ' + r.actions : ''].filter(Boolean).join(' · ');
+      const extra = r.actions ? T('Actions:') + ' ' + r.actions : '';
       const cells = [r.year || r.date, r.first_author, r.title, r.venue + (extra ? ' (' + extra + ')' : ''), r.link].map((v, i) => wrap(v, colW[i]));
       const n = Math.max(...cells.map((c) => c.length));
       if (y - n * LH < M) { newPage(); text(M, y, current + ' (continued)', true); y -= LH + 2; header(); }
@@ -79,7 +78,7 @@
     return bytes;
   };
 
-  const LABEL = { all: 'all literature lists', recent: 'most recent PubMed records', scispace: 'SciSpace records', cited: 'most-cited works', records: 'PubMed records behind the counts', openalex: 'OpenAlex records not in PubMed' };
+  const LABEL = { all: 'all literature lists', recent: 'most recent PubMed records', scispace: 'SciSpace records', records: 'PubMed records behind the counts', openalex: 'OpenAlex records not in PubMed' };
 
   // Publications matched to one CMP action (PubMed records behind the counts plus OpenAlex records not in PubMed).
   const hasAction = (r, id) => String(r.actions || '').split(',').map((x) => x.trim()).includes(id);
@@ -87,8 +86,8 @@
     if (!id) return [];
     const pr = GD.ok('pubmed_records') || [], oa = GD.ok('oa_records') || [];
     return [
-      ...pr.filter((r) => r.title && hasAction(r, id)).map((r) => ({ list: T('PubMed'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.journal || '', citations: '', theme: '', actions: r.actions || '', link: doiLink(r.doi) || 'https://pubmed.ncbi.nlm.nih.gov/' + r.pmid + '/' })),
-      ...oa.filter((r) => hasAction(r, id)).map((r) => ({ list: T('OpenAlex (not in PubMed)'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.source || '', citations: r.citations ? String(r.citations) : '', theme: r.type || '', actions: r.actions || '', link: r.doi ? 'https://doi.org/' + r.doi : 'https://openalex.org/' + r.openalex_id }))
+      ...pr.filter((r) => r.title && hasAction(r, id)).map((r) => ({ list: T('PubMed'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.journal || '', type: '', actions: r.actions || '', link: doiLink(r.doi) || 'https://pubmed.ncbi.nlm.nih.gov/' + r.pmid + '/' })),
+      ...oa.filter((r) => hasAction(r, id)).map((r) => ({ list: T('OpenAlex (not in PubMed)'), year: r.year == null ? '' : String(r.year), date: '', first_author: r.first_author || '', title: r.title || '', venue: r.source || '', type: r.type || '', actions: r.actions || '', link: r.doi ? 'https://doi.org/' + r.doi : 'https://openalex.org/' + r.openalex_id }))
     ].sort((x, y) => (x.list === y.list ? 0 : x.list === 'PubMed' ? -1 : 1) || (Number(y.year) || 0) - (Number(x.year) || 0));
   };
   const actionLabel = (id) => { const e = (GD.ok('evidence_counts') || []).find((x) => x.id === id); return e ? id + ' (' + T(e.label) + ')' : id; };

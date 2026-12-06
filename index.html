@@ -264,13 +264,12 @@
         <option value="recent">Most recent PubMed records</option>
         <option value="scispace">SciSpace records</option>
         <option value="openalex">OpenAlex records not in PubMed</option>
-        <option value="cited">Most-cited works</option>
       </select></label>
       <button type="button" class="gd-more" data-lit-dl="csv">CSV</button>
       <button type="button" class="gd-more" data-lit-dl="pdf">PDF</button>
-      <span class="gd-note" data-draw="lit_dl" data-source="pubmed_live scispace_live most_cited pubmed_records" aria-live="polite"></span>
+      <span class="gd-note" data-draw="lit_dl" data-source="pubmed_live scispace_live pubmed_records" aria-live="polite"></span>
     </div>
-    <p class="gd-note">Personal-data protection (LGPD, Lei nº 13.709/2018): in these tables and downloads each publication is identified by year, title, journal and DOI or PubMed link, and authorship is shown only as the first author’s surname followed by “et al.”. Full author names, affiliations, e-mail addresses and other personal data are not stored or exported. The downloads list bibliographic records only; they do not include the articles themselves, which remain with their publishers.</p>
+    <p class="gd-note">Personal-data protection (LGPD, Lei nº 13.709/2018): in these tables and downloads each publication is identified only by what its journal publishes: year, title, journal, the first author’s surname followed by “et al.” and the direct DOI link (a PubMed or OpenAlex link only when there is no DOI). Abstracts, citation counts, full author names, affiliations, e-mail addresses and other personal data are not shown, stored or exported. The CMP actions matched to each record are this dashboard’s own classification. The downloads list bibliographic records only; they do not include the articles themselves, which remain with their publishers.</p>
   </div>
 
   <h3 class="gd-h3">Most recent PubMed records (live)</h3>
@@ -283,28 +282,18 @@
   </div>
 
   <h3 class="gd-h3">Recent records from SciSpace (snapshot of 15 November 2026)</h3>
-  <p class="gd-note">A snapshot of a SciSpace search run on 15 November 2026: up to one hundred of the newest records since 2015 for a question on franciscana conservation, abundance and threats. Only records naming Pontoporia, the franciscana or the toninha are kept. Records from 2025 onwards are listed; earlier ones open on request or by choosing a year. Themes come from keywords and are an aid to browsing, not a classification.</p>
+  <p class="gd-note">A snapshot of a SciSpace search run on 15 November 2026: up to one hundred of the newest records since 2015 for a question on franciscana conservation, abundance and threats. Only records naming Pontoporia, the franciscana or the toninha are kept, each with its journal metadata and direct DOI link. Records from 2025 onwards are listed; earlier ones open on request or by choosing a year.</p>
   <div class="gd-controls">
     <label>Year <select class="dash-select" data-draw="f_sci_year" data-source="scispace_live" aria-label="Filter SciSpace records by year"></select></label>
-    <label>Theme <select class="dash-select" data-draw="f_sci_theme" data-source="scispace_live" aria-label="Filter SciSpace records by theme"></select></label>
     <span class="gd-note" data-draw="sci_count" data-source="scispace_live">—</span>
   </div>
   <div class="gd-wrap">
     <table class="gd-table" id="scispace-table" data-source="scispace_live" data-row-key="title">
-      <thead><tr><th data-field="year">Year</th><th data-field="first_author">First author</th><th data-field="title">Title</th><th data-field="venue">Venue</th><th data-field="theme">Theme</th><th data-field="citations">Citations</th><th>Link</th></tr></thead>
+      <thead><tr><th data-field="year">Year</th><th data-field="first_author">First author</th><th data-field="title">Title</th><th data-field="venue">Venue</th><th>Link</th></tr></thead>
       <tbody data-draw="sci_body"></tbody>
     </table>
   </div>
   <button type="button" class="gd-more" data-draw="sci_more" data-source="scispace_live" aria-controls="scispace-table"></button>
-
-  <h3 class="gd-h3">Most-cited works</h3>
-  <p class="gd-note">The most-cited works in the OpenAlex snapshot of 30 November 2026; citation counts are those of OpenAlex. This file can be replaced by a Scopus or Web of Science export.</p>
-  <div class="gd-wrap">
-    <table class="gd-table" id="cited-table" data-source="most_cited" data-row-key="title">
-      <thead><tr><th data-field="year">Year</th><th data-field="first_author">First author</th><th data-field="title">Title</th><th data-field="journal">Journal</th><th data-field="citations">Citations</th><th>Link</th></tr></thead>
-      <tbody data-draw="cited_body"></tbody>
-    </table>
-  </div>
 </section>
 
 <section class="gd-sec" id="evidence">
@@ -373,7 +362,7 @@
       <li><b>IWC CMP and assessment documents.</b> When the IWC Comprehensive Assessment (from 2026) or a revised CMP action table is available, it is transcribed into the data files; the actions, priorities and abundance files are then replaced and the page redraws.</li>
       <li><b>Direct replacement of a data file.</b> Edit or replace a file in <code>data/</code>, keeping the same field names, and commit; the page redraws from the new file.</li>
       <li><b>PubMed and SciSpace.</b> The PubMed recent-records table is live; the SciSpace table, the annual series and the counts per action are dated snapshots, regenerated with the scripts in <code>tools/</code>.</li>
-      <li><b>OpenAlex, Scopus and Web of Science.</b> The OpenAlex snapshot (records per year, most-cited works and records added to the counts) can be rerun at any time; it is deduplicated against PubMed by PMID, DOI and title. Scopus and Web of Science exports can replace the most-cited file.</li>
+      <li><b>OpenAlex, Scopus and Web of Science.</b> The OpenAlex snapshot (records per year and records added to the counts) can be rerun at any time; it is deduplicated against PubMed by PMID, DOI and title. Scopus and Web of Science exports can be added in the same way.</li>
       <li><b>IMMAs and the PAN Toninha.</b> Supplying the IUCN IMMA dataset and the 2nd-cycle PAN Toninha objectives would add the IMMA map and a PAN evidence table, as in the Guiana dolphin dashboard.</li>
     </ol>
   </div>
@@ -420,7 +409,7 @@
     <li>Priem et al. (2022). OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts. arXiv:2205.01833 (openalex.org).</li>
     <li>Natural Earth (1:50m cultural vectors, world-atlas 2.0.2), public domain, naturalearthdata.com.</li>
     <li>PubMed, National Center for Biotechnology Information, U.S. National Library of Medicine (pubmed.ncbi.nlm.nih.gov).</li>
-    <li>SciSpace (scispace.com), scholarly search used for abundance abstracts, the recent-records table and citation counts.</li>
+    <li>SciSpace (scispace.com), scholarly search used to locate the abundance papers and for the recent-records table.</li>
   </ul>
 </section>
 

@@ -6,9 +6,10 @@ topics used for PubMed (same keyword rules), and writes:
   data/oa_records.json      records added to the PubMed set, with matched actions
   data/oa_year_counts.json  OpenAlex works per year (articles, reviews, chapters, preprints, theses)
   data/evidence_counts.json updated with count_oa and the integrated count
-  data/most_cited.json      most-cited works from OpenAlex
 Authorship is reduced to the first author's surname followed by "et al." (personal-data protection);
-abstracts are used only for topic matching and are not stored.
+abstracts are used only for topic matching and are not stored. Citation counts are used only to
+choose between duplicate records and are not stored either: the public files keep only what the
+journals publish with each work (year, title, venue, type, DOI) and the matched CMP actions.
 Run from the repository root: python3 tools/build_openalex.py
 """
 import json, os, re, time, unicodedata, urllib.parse, urllib.request, collections, datetime
@@ -188,13 +189,9 @@ out = []
 for r in sorted(added, key=lambda x: (-(x['year'] or 0), x['title'])):
     mb = set(r['matched_by'].values())
     out.append(dict(openalex_id=r['openalex_id'], year=r['year'], first_author=r['first_author'], title=r['title'], source=r['source'],
-                    type=r['type'], doi=r['doi'], citations=r['citations'], actions=', '.join(r['actions']),
+                    type=r['type'], doi=r['doi'], actions=', '.join(r['actions']),
                     matched_by=('title and abstract' if len(mb) > 1 or 'title and abstract' in mb else (mb.pop() if mb else ''))))
 json.dump(out, open(os.path.join(DATA, 'oa_records.json'), 'w'), ensure_ascii=False, indent=1)
 
-top = sorted(recs, key=lambda x: -x['citations'])[:12]
-json.dump([dict(year=r['year'], first_author=r['first_author'], title=r['title'], journal=r['source'], citations=r['citations'],
-                doi=('https://doi.org/' + r['doi']) if r['doi'] else '', source='OpenAlex', retrieved=TODAY) for r in top],
-          open(os.path.join(DATA, 'most_cited.json'), 'w'), ensure_ascii=False, indent=1)
-print('added with a topic', sum(1 for r in added if r['actions']), '| most cited', top[0]['citations'])
+print('added with a topic', sum(1 for r in added if r['actions']))
 print({row['id']: (row['count_pubmed'], row.get('count_oa')) for row in rows})

@@ -222,23 +222,10 @@ for a in actions:
 dump('evidence_counts.json', dict(retrieved='2026-11-15', baseline=len(pm), query='Pontoporia[tiab] OR "franciscana dolphin"[tiab] OR "franciscana dolphins"[tiab] OR franciscanas[tiab] OR toninha[tiab] OR toninhas[tiab]', rows=pm_counts))
 print({r['id']: r['count_pubmed'] for r in pm_counts})
 
-# records list (small) for the most-cited table substitute and record browser
+# records list for the record browser (journal metadata and matched actions only)
 recs = [dict(pmid=r['pmid'], year=r['year'], first_author=r.get('first_author', ''), title=r['title'], journal=r['journal'], doi=r['doi'], actions=', '.join(matched.get(r['pmid'], []))) for r in sorted(pm, key=lambda x: -(x['year'] or 0))]
 dump('pubmed_records.json', recs)
 
-# most-cited (SciSpace citation counts from searches made on 15 Nov 2026)
-cited = [
- dict(year=2003, first_author='Secchi et al.', title='Applying the phylogeographic concept to identify franciscana dolphin stocks: implications to meet management objectives', journal='J. Cetacean Res. Manage.', citations=151, doi=''),
- dict(year=2010, first_author='Mendez et al.', title='Isolation by environmental distance in mobile marine species: molecular ecology of franciscana dolphins at their southern range', journal='Molecular Ecology', citations=144, doi=''),
- dict(year=2014, first_author='Cunha et al.', title='Population structure of the endangered franciscana dolphin (Pontoporia blainvillei): reassessing management units', journal='PLOS ONE', citations=100, doi='https://doi.org/10.1371/journal.pone.0085633'),
- dict(year=2002, first_author='Ott et al.', title='Report of the working group on fishery interactions', journal='Latin American Journal of Aquatic Mammals', citations=99, doi=''),
- dict(year=2001, first_author='Secchi et al.', title='A first estimate of franciscana (Pontoporia blainvillei) abundance off southern Brazil', journal='J. Cetacean Res. Manage.', citations=77, doi=''),
- dict(year=2008, first_author='Mendez et al.', title='Conservation genetics of the franciscana dolphin in Northern Argentina: population structure, by-catch impacts, and management implications', journal='Conservation Genetics', citations=74, doi=''),
- dict(year=2009, first_author='Danilewicz et al.', title='Habitat use patterns of franciscana dolphins (Pontoporia blainvillei) off southern Brazil in relation to water depth', journal='J. Mar. Biol. Assoc. UK', citations=68, doi=''),
- dict(year=2009, first_author='Crespo et al.', title='Abundance and distribution of endangered Franciscana dolphins in Argentine waters and conservation implications', journal='Marine Mammal Science', citations=65, doi='https://doi.org/10.1111/J.1748-7692.2009.00313.X'),
-]
-for c in cited: c.update(source='SciSpace', retrieved='2026-11-15')
-dump('most_cited.json', cited)
 
 flags = [
  dict(topic='Abundance in Argentina', status='To confirm', issue='The CMS implementation report (Oct 2025) states that no abundance estimates exist for FMAs IVa–IVe; Crespo et al. (2026, published Mar 2026) report estimates for FMA IVb (11,070) and IVc (3,309).', action='Confirm with the IWC Scientific Committee which Argentine estimates will enter the Comprehensive Assessment.', resolution='Both estimates are shown under FMA IVb and IVc; FMAs IVa, IVd and IVe are shown without estimates.'),

@@ -77,6 +77,13 @@
   "resolution": "They were removed from the OpenAlex records, the annual series, the most-cited list and the evidence counts; a work is now kept only when it names Pontoporia, or the toninha or franciscana together with a cetacean word. Ten PubMed records of 1971–1978 saved without a title now show their titles."
  },
  {
+  "topic": "Article information shown",
+  "status": "Resolved",
+  "issue": "The literature tables, the SciSpace snapshot and the tools folder held abstracts, abstract excerpts, citation counts and keyword themes that are not published by the journals with each article.",
+  "action": "Show only the journal metadata of each article (year, title, journal, first author’s surname followed by “et al.”) and its direct DOI link; keep the matched CMP actions as this dashboard’s own classification.",
+  "resolution": "Abstracts, excerpts, citation counts and themes were removed on 6 Dec 2026, with the most-cited table. Abstracts are used only locally, for topic matching, and are not published."
+ },
+ {
   "topic": "Subspecies",
   "status": "Resolved",
   "issue": "The CMS COP15 documents name two subspecies, P. b. blainvillei and P. b. pukusi (FMA Ia).",
