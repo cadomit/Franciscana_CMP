@@ -1,0 +1,616 @@
+{
+ "retrieved": "2026-11-15",
+ "query": "What is known about the conservation, abundance, bycatch and threats of the franciscana dolphin or toninha (Pontoporia blainvillei)? year:2015-2026 sort:newest limit:100",
+ "returned": 100,
+ "records": [
+  {
+   "year": 2026,
+   "first_author": "Caiaffa et al.",
+   "title": "Spatial overlap between cetaceans and gillnet fisheries in Southeastern Brazilian waters and implications for bycatch mitigation",
+   "venue": "Biodiversity and Conservation",
+   "doi": "10.1007/s10531-026-03445-2"
+  },
+  {
+   "year": 2026,
+   "first_author": "Vale",
+   "title": "Vivendo entre desafios: sobreposição espaço-temporal de Pontoporia blainvillei e Sotalia guianensis com atividade pesqueira no sul de Ilhabela, São Paulo, Brasil",
+   "venue": "",
+   "doi": "10.34019/ufjf/di/2026/00351"
+  },
+  {
+   "year": 2026,
+   "first_author": "Canesin et al.",
+   "title": "A chromosome-level genome of the franciscana dolphin, Pontoporia blainvillei",
+   "venue": "",
+   "doi": "10.64898/2026.07.31.742074"
+  },
+  {
+   "year": 2026,
+   "first_author": "Ribeiro et al.",
+   "title": "Spatio-temporal patterns of franciscana dolphins and overlap with offshore wind farm areas in southern Brazil",
+   "venue": "Endangered Species Research",
+   "doi": "10.3354/esr01524"
+  },
+  {
+   "year": 2026,
+   "first_author": "Azevedo et al.",
+   "title": "The Franciscana ( Pontoporia blainvillei ) in the Northern Limit of the FMA II : Strandings and Habitat Use in I lha G rande B ay",
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.70184"
+  },
+  {
+   "year": 2026,
+   "first_author": "Claudino et al.",
+   "title": "Lack of Compliance in Gillnet Fisheries Regulations Increases Risk to a Vulnerable Species",
+   "venue": "Fisheries Management and Ecology",
+   "doi": "10.1111/fme.70074"
+  },
+  {
+   "year": 2026,
+   "first_author": "Valente et al.",
+   "title": "Marine debris ingestion by cetaceans stranded on the coast of Southern Brazil",
+   "venue": "Marine Pollution Bulletin",
+   "doi": "10.1016/j.marpolbul.2026.119614"
+  },
+  {
+   "year": 2026,
+   "first_author": "Crespo et al.",
+   "title": "Abundance estimation of franciscana dolphins by means of aerial surveys in Buenos Aires province, Argentina, with comments on mortality rates",
+   "venue": "Mastozoología neotropical",
+   "doi": "10.31687/saremmn.26.33.02.07.e1297"
+  },
+  {
+   "year": 2026,
+   "first_author": "Barreto et al.",
+   "title": "Seasonal Occurrence and Behavior of an Endangered Franciscana Dolphin ( Pontoporia blainvillei pukusi ) Population",
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.70156"
+  },
+  {
+   "year": 2026,
+   "first_author": "Krmpotic et al.",
+   "title": "Sensory Biology of the Franciscana ( Pontoporia blainvillei , Pontoporiidae, Cetartiodactyla): Ontogenetic Modifications of Vibrissae and Vibrissal Crypts",
+   "venue": "Integrative Zoology",
+   "doi": "10.1111/1749-4877.70064"
+  },
+  {
+   "year": 2025,
+   "first_author": "Bravo et al.",
+   "title": "Neumonía lipídica en un delfín franciscana (pontoporia blainvillei)",
+   "venue": "Revista Methodo.",
+   "doi": "10.22529/me.2025.10s(1)12"
+  },
+  {
+   "year": 2025,
+   "first_author": "Mura et al.",
+   "title": "Drone-calibrated acoustic footprints infer group size in franciscana dolphins Pontoporia blainvillei",
+   "venue": "Endangered Species Research",
+   "doi": "10.3354/esr01470"
+  },
+  {
+   "year": 2025,
+   "first_author": "Mura",
+   "title": "Estimation of distribution, density, and abundance of franciscana dolphins (Pontoporia blainvillei) in FMA-Ia (Espírito Santo, Brazil) using passive acoustic monitoring (PAM)",
+   "venue": "",
+   "doi": "10.34019/ufjf/di/2025/00073"
+  },
+  {
+   "year": 2025,
+   "first_author": "Ballabio et al.",
+   "title": "Stranding pattern and impact of fishing interaction in franciscana dolphin (Pontoporia blainvillei) in the north coast of São Paulo, Brazil – Contributions to the knowledge of the Franciscana Management Area (FMA IIa)",
+   "venue": "Latin American Journal of Aquatic Mammals",
+   "doi": "10.5597/lajam00354"
+  },
+  {
+   "year": 2025,
+   "first_author": "Mura et al.",
+   "title": "Spatiotemporal group definition of franciscana dolphins from passive acoustic data",
+   "venue": "JASA express letters",
+   "doi": "10.1121/10.0038646"
+  },
+  {
+   "year": 2025,
+   "first_author": "Machado et al.",
+   "title": "Encalhes de Toninhas (Pontoporia blainvillei) na Costa de Santa Catarina: Interações com a Atividade Pesqueira",
+   "venue": "Brazilian Journal of Biological Sciences",
+   "doi": "10.21472/bjbs.v12n27-009"
+  },
+  {
+   "year": 2025,
+   "first_author": "Denuncio et al.",
+   "title": "Nutritional Ecology of Lactation in Franciscana Dolphins (Pontoporia blainvillei) From Argentina",
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.70029"
+  },
+  {
+   "year": 2025,
+   "first_author": "Giardino et al.",
+   "title": "The acoustic detection of the Franciscana dolphin (Pontoporia blainvillei), in open sea off the coast of Argentina",
+   "venue": "",
+   "doi": "10.1080/00288330.2024.2445825"
+  },
+  {
+   "year": 2024,
+   "first_author": "Barreto et al.",
+   "title": "Franciscana's (Pontoporia blainvillei) Diving and Surface Times Through Drone Monitoring",
+   "venue": "",
+   "doi": "10.32388/plhh9w"
+  },
+  {
+   "year": 2024,
+   "first_author": "Barreto et al.",
+   "title": "Association of Franciscana (Pontoporia blainvillei) Occurrence with the Doce River Plume",
+   "venue": "",
+   "doi": "10.32388/tr4du6"
+  },
+  {
+   "year": 2024,
+   "first_author": "Bessega et al.",
+   "title": "Franciscana, Pontoporia blainvillei, stranding records from systematic beach surveys, opportunistic and incidental capture reports at theRío Negro Estuary, Patagonia, Argentina (2003 – 2023)",
+   "venue": "Latin American Journal of Aquatic Mammals",
+   "doi": "10.5597/lajam00337"
+  },
+  {
+   "year": 2024,
+   "first_author": "Loureiro et al.",
+   "title": "Rescue, Rehabilitation, and Feeding Schedule of a Franciscana Dolphin (Pontoporia blainvillei) Calf Stranded in Argentina",
+   "venue": "Animals",
+   "doi": "10.3390/ani14192762"
+  },
+  {
+   "year": 2024,
+   "first_author": "Zimmer-Correa et al.",
+   "title": "Plastic ingestion by odontocetes from the Western South Atlantic: a particular concern to a threatened species.",
+   "venue": "Environmental Pollution",
+   "doi": "10.1016/j.envpol.2024.124659"
+  },
+  {
+   "year": 2024,
+   "first_author": "Zappes et al.",
+   "title": "Overlapping Areas Used for Artisanal Fishing and Populations of Franciscana Dolphin (Pontoporia blainvillei) in the Southwest Atlantic Ocean",
+   "venue": "Revista Sociedade & Natureza",
+   "doi": "10.14393/sn-v36-2024-72021"
+  },
+  {
+   "year": 2024,
+   "first_author": "Wilson et al.",
+   "title": "Pontoporia blainvillei",
+   "venue": "",
+   "doi": ""
+  },
+  {
+   "year": 2024,
+   "first_author": "Santos-Neto et al.",
+   "title": "PAHs in franciscana dolphins from the Southwestern Atlantic Ocean: Concentration and maternal transfer assessments.",
+   "venue": "Marine Pollution Bulletin",
+   "doi": "10.1016/j.marpolbul.2024.116455"
+  },
+  {
+   "year": 2024,
+   "first_author": "Teixeira et al.",
+   "title": "Trophic ecology and small‐scale differentiation of ecological groups of franciscana dolphin, Pontoporia blainvillei, in southeastern Brazil, revealed by carbon and nitrogen stable isotopes",
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.13128"
+  },
+  {
+   "year": 2024,
+   "first_author": "Tostado-Marcos et al.",
+   "title": "Nature or Nurture: Is the Digestive System of the Pontoporia blainvillei Influenced or Determined by Its Diet?",
+   "venue": "Animals",
+   "doi": "10.3390/ani14050661"
+  },
+  {
+   "year": 2023,
+   "first_author": "Jerdy et al.",
+   "title": "Cholangiocellular adenoma in Franciscana dolphins (Pontoporia blainvillei)",
+   "venue": "Veterinary Record Case Reports",
+   "doi": "10.1002/vrc2.770"
+  },
+  {
+   "year": 2023,
+   "first_author": "Domingues et al.",
+   "title": "Toninha: um pequeno cetáceo ameaçado de extinção",
+   "venue": "",
+   "doi": "10.11606/9786599585456"
+  },
+  {
+   "year": 2023,
+   "first_author": "Secchi et al.",
+   "title": "A first estimate of franciscana (Pontoporia blainvillei) abundance off southern Brazil",
+   "venue": "The journal of cetacean research and management",
+   "doi": "10.47536/jcrm.v3i1.906"
+  },
+  {
+   "year": 2023,
+   "first_author": "Beneditto et al.",
+   "title": "Biology and conservation of the franciscana (Pontoporia blainvillei) in the north of Rio de Janeiro State, Brazil",
+   "venue": "The journal of cetacean research and management",
+   "doi": "10.47536/jcrm.v3i2.889"
+  },
+  {
+   "year": 2023,
+   "first_author": "management",
+   "title": "Molecular analysis of the social and population structure of the franciscana (Pontoporia blainvillei): conservation implications",
+   "venue": "",
+   "doi": "10.47536/jcrm.v5i1.828"
+  },
+  {
+   "year": 2023,
+   "first_author": "Secchi et al.",
+   "title": "Applying the phylogeographic concept to identify franciscana dolphin stocks: implications to meet management objectives",
+   "venue": "The journal of cetacean research and management",
+   "doi": "10.47536/jcrm.v5i1.827"
+  },
+  {
+   "year": 2023,
+   "first_author": "Series",
+   "title": "Critically endangered franciscana dolphins in an estuarine area: fine-scale habitat use and distribution from acoustic monitoring in Babitonga Bay, southern Brazil",
+   "venue": "",
+   "doi": "10.3354/meps14249"
+  },
+  {
+   "year": 2023,
+   "first_author": "",
+   "title": "A Review on Cadmium, Mercury, and Lead Loads in Pontoporia blainvillei, the Most Endangered Dolphin Species from the Southwest Atlantic",
+   "venue": "",
+   "doi": "10.1201/9781003186441_10"
+  },
+  {
+   "year": 2023,
+   "first_author": "Sartori et al.",
+   "title": "Photo-identification of franciscanas (Pontoporia blainvillei) in Babitonga Bay, Santa Catarina State, Brazil",
+   "venue": "The journal of cetacean research and management",
+   "doi": "10.47536/jcrm.v16i1.443"
+  },
+  {
+   "year": 2023,
+   "first_author": "Araújo et al.",
+   "title": "Local ecological knowledge of fishers from southern and southeastern Brazil about the franciscana dolphin Pontoporia blainvillei: Strategies for conservation.",
+   "venue": "Anais Da Academia Brasileira De Ciencias",
+   "doi": "10.1590/0001-3765202320201111"
+  },
+  {
+   "year": 2022,
+   "first_author": "Sucunza et al.",
+   "title": "Assessing bias in aerial surveys for cetaceans: Results from experiments conducted with the franciscana dolphin",
+   "venue": "Frontiers in Marine Science",
+   "doi": "10.3389/fmars.2022.1016444"
+  },
+  {
+   "year": 2022,
+   "first_author": "Ramos et al.",
+   "title": "Carcass non-recovery rate of franciscana dolphin (Pontoporia blainvillei), calibrated with a drift mark-recapture study at FMA Ia, Brazil",
+   "venue": "Latin American Journal of Aquatic Mammals",
+   "doi": "10.5597/lajam00288"
+  },
+  {
+   "year": 2022,
+   "first_author": "Penha et al.",
+   "title": "Guidelines to merge stranding databases: the case of franciscana (Pontoporia blainvillei) in the extreme South of Brazil",
+   "venue": "Latin American Journal of Aquatic Mammals",
+   "doi": "10.5597/lajam00289"
+  },
+  {
+   "year": 2022,
+   "first_author": "Mittermeier et al.",
+   "title": "Pontoporiidae Gray 1870",
+   "venue": "",
+   "doi": ""
+  },
+  {
+   "year": 2022,
+   "first_author": "Paitach et al.",
+   "title": "Assessing effectiveness and side effects of likely “seal safe” pinger sounds to ward off endangered franciscana dolphins ( Pontoporia blainvillei )",
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.12907"
+  },
+  {
+   "year": 2022,
+   "first_author": "Cunha",
+   "title": "Genetic diversity, population structure, and phylogeography",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00018-5"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Coastal development and habitat loss: understanding and resolving associated threats to the franciscana, Pontoporia blainvillei",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00010-0"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Behavior and movement patterns of franciscana dolphins",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00014-8"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Abundance estimates of franciscana dolphins (Pontoporia blainvillei): a review and future recommendations",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00009-4"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "The life history of franciscana dolphins",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00012-4"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Chemical pollution and franciscana—a review",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00017-3"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Alternative fishing methods, the potential use of “pingers,” and other solutions to reduce the bycatch of franciscana dolphins (Pontoporia blainvillei)",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00016-1"
+  },
+  {
+   "year": 2022,
+   "first_author": "Kolesnikovas",
+   "title": "Rehabilitation of stranded specimens",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00011-2"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Marine protected areas: Their potential for the conservation of the franciscana",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00005-7"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "International and regional agreements, national legislation, and public policies",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00020-3"
+  },
+  {
+   "year": 2022,
+   "first_author": "Zappes et al.",
+   "title": "Ethnoecological approaches and fishermen perception",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00013-6"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Gillnet fishing characteristics in Franciscana Management Areas",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00006-9"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Overview of franciscana diet",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00003-3"
+  },
+  {
+   "year": 2022,
+   "first_author": "Secchi et al.",
+   "title": "Is the franciscana bycatch in gillnet fisheries sustainable?",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00004-5"
+  },
+  {
+   "year": 2022,
+   "first_author": "",
+   "title": "Long-term patterns of franciscana strandings throughout its distribution",
+   "venue": "",
+   "doi": "10.1016/b978-0-323-90974-7.00019-7"
+  },
+  {
+   "year": 2021,
+   "first_author": "Wells et al.",
+   "title": "Tagging, ranging patterns, and behavior of franciscana dolphins (Pontoporia blainvillei) off Argentina and Brazil: Considerations for conservation",
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.12879"
+  },
+  {
+   "year": 2021,
+   "first_author": "Secchi et al.",
+   "title": "A Synthesis of the Ecology, Human-Related Threats and Conservation Perspectives for the Endangered Franciscana Dolphin",
+   "venue": "Frontiers in Marine Science",
+   "doi": "10.3389/fmars.2021.617956"
+  },
+  {
+   "year": 2021,
+   "first_author": "Campos et al.",
+   "title": "Trophic relationships and use of area of two sympatric small cetaceans in the Southwestern Atlantic Ocean determined by carbon and nitrogen stable isotopes.",
+   "venue": "Anais Da Academia Brasileira De Ciencias",
+   "doi": "10.1590/0001-3765202120200638"
+  },
+  {
+   "year": 2021,
+   "first_author": "Bassoi et al.",
+   "title": "Intrapopulation variation in the diet of franciscana dolphin (Pontoporia blainvillei) off southern Brazil",
+   "venue": "Journal of the Marine Biological Association of the United Kingdom",
+   "doi": "10.1017/s0025315421000436"
+  },
+  {
+   "year": 2021,
+   "first_author": "Cunha et al.",
+   "title": "Microsatellite markers for the endangered franciscana dolphin (Pontoporia blainvillei).",
+   "venue": "Molecular Biology Reports",
+   "doi": "10.1007/s11033-021-06263-7"
+  },
+  {
+   "year": 2020,
+   "first_author": "Oliveira et al.",
+   "title": "Low Genetic Diversity of the Endangered Franciscana (Pontoporia blainvillei) in Its Northernmost, Isolated Population (FMAIa, Espírito Santo, Brazil)",
+   "venue": "Frontiers in Marine Science",
+   "doi": "10.3389/fmars.2020.608276"
+  },
+  {
+   "year": 2020,
+   "first_author": "Carman et al.",
+   "title": "Los límites de la divergencia entre saberes populares y expertos: El debate en torno a la conservación del delfín franciscana y las prácticas pesqueras sustentables",
+   "venue": "",
+   "doi": "10.1590/1678-49442020v26n3a200"
+  },
+  {
+   "year": 2020,
+   "first_author": "Berninsone et al.",
+   "title": "Switching Gillnets to Longlines: An Alternative to Mitigate the Bycatch of Franciscana Dolphins (Pontoporia blainvillei) in Argentina",
+   "venue": "Frontiers in Marine Science",
+   "doi": "10.3389/fmars.2020.00699"
+  },
+  {
+   "year": 2020,
+   "first_author": "Machado et al.",
+   "title": "Trophic overlap between marine mammals and fisheries in subtropical waters in the western South Atlantic",
+   "venue": "Marine Ecology Progress Series",
+   "doi": "10.3354/meps13284"
+  },
+  {
+   "year": 2020,
+   "first_author": "Campos et al.",
+   "title": "Feeding habits of the franciscana dolphin (Pontoporia blainvillei) in south-eastern Brazil",
+   "venue": "Journal of the Marine Biological Association of the United Kingdom",
+   "doi": "10.1017/s0025315420000120"
+  },
+  {
+   "year": 2019,
+   "first_author": "Rupil et al.",
+   "title": "Dieta da toninha (Pontoporia blainvillei) na costa norte do Espírito Santo, Brasil",
+   "venue": "Biotemas",
+   "doi": "10.5007/2175-7925.2019v32n2p87"
+  },
+  {
+   "year": 2019,
+   "first_author": "Pinheiro et al.",
+   "title": "Opportunistic Development and Environmental Disaster Threat Franciscana Dolphins in the Southeast of Brazil",
+   "venue": "Tropical Conservation Science",
+   "doi": "10.1177/1940082919847886"
+  },
+  {
+   "year": 2018,
+   "first_author": "Drago et al.",
+   "title": "Mouth gape determines the response of marine top predators to long-term fishery-induced changes in food web structure",
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-018-34100-8"
+  },
+  {
+   "year": 2018,
+   "first_author": "Sucunza et al.",
+   "title": "Refining estimates of availability bias to improve assessments of the conservation status of an endangered dolphin",
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0194213"
+  },
+  {
+   "year": 2018,
+   "first_author": "Henning et al.",
+   "title": "Geographical and intrapopulation variation in the diet of a threatened marine predator, Pontoporia blainvillei (Cetacea)",
+   "venue": "Biotropica",
+   "doi": "10.1111/btp.12503"
+  },
+  {
+   "year": 2018,
+   "first_author": "Amaral",
+   "title": "Influência do ambiente marinho no padrão de distribuição e na estrutura genética de mamíferos marinhos predadores de topo de cadeia",
+   "venue": "",
+   "doi": ""
+  },
+  {
+   "year": 2018,
+   "first_author": "Cremer et al.",
+   "title": "Behavior and Ecology of Endangered Species Living Together: Long-Term Monitoring of Resident Sympatric Dolphin Populations",
+   "venue": "",
+   "doi": "10.1007/978-3-319-56985-7_17"
+  },
+  {
+   "year": 2017,
+   "first_author": "Paitach et al.",
+   "title": "Tidal and seasonal influences in dolphin habitat use in a southern Brazilian estuary",
+   "venue": "Scientia Marina",
+   "doi": "10.3989/scimar.04495.25a"
+  },
+  {
+   "year": 2017,
+   "first_author": "Silveira et al.",
+   "title": "Prey species of franciscana Pontoporia blainvillei as paratenic hosts of helminths.",
+   "venue": "Diseases of Aquatic Organisms",
+   "doi": "10.3354/dao03101"
+  },
+  {
+   "year": 2017,
+   "first_author": "Hoss et al.",
+   "title": "GASTROINTESTINAL HELMINTHS OF THE FRANCISCANA Pontoporia blainvillei (MAMMALIA: CETARTIODACTYLA) IN THE NORTHERN COAST OF RIO GRANDE DO SUL STATE, SOUTHERN BRAZIL",
+   "venue": "Oecologia Australis",
+   "doi": "10.4257/oeco.2017.2101.08"
+  },
+  {
+   "year": 2017,
+   "first_author": "Romero et al.",
+   "title": "Metals as chemical tracers to discriminate ecological populations of threatened Franciscana dolphins (Pontoporia blainvillei) from Argentina.",
+   "venue": "Environmental Science and Pollution Research",
+   "doi": "10.1007/s11356-016-7970-9"
+  },
+  {
+   "year": 2016,
+   "first_author": "Gariboldi et al.",
+   "title": "Patterns of population structure at microsatellite and mitochondrial DNA markers in the franciscana dolphin (Pontoporia blainvillei)",
+   "venue": "Ecology and Evolution",
+   "doi": "10.1002/ece3.2596"
+  },
+  {
+   "year": 2016,
+   "first_author": "Denuncio et al.",
+   "title": "Beak deviations in the skull of Franciscana dolphins Pontoporia blainvillei from Argentina.",
+   "venue": "Diseases of Aquatic Organisms",
+   "doi": "10.3354/dao03012"
+  },
+  {
+   "year": 2016,
+   "first_author": "Negri et al.",
+   "title": "Biological parameters of franciscana dolphins, Pontoporia blainvillei , by-caught in artisanal fisheries off southern Buenos Aires, Argentina",
+   "venue": "Journal of the Marine Biological Association of the United Kingdom",
+   "doi": "10.1017/s0025315414000393"
+  },
+  {
+   "year": 2016,
+   "first_author": "Negri et al.",
+   "title": "Genetic diversity and population structure of the franciscana dolphin, Pontoporia blainvillei, in Southern Buenos Aires, Argentina",
+   "venue": "New Zealand Journal of Marine and Freshwater Research",
+   "doi": "10.1080/00288330.2016.1146308"
+  },
+  {
+   "year": 2015,
+   "first_author": "Gariboldi et al.",
+   "title": "Population Genetics of Franciscana Dolphins (Pontoporia blainvillei): Introducing a New Population from the Southern Edge of Their Distribution.",
+   "venue": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0132854"
+  },
+  {
+   "year": 2015,
+   "first_author": "Frainer et al.",
+   "title": "Postnatal development of franciscana's (Pontoporia blainvillei) biosonar relevant structures with potential implications for function, life history, and bycatch",
+   "venue": "Marine Mammal Science",
+   "doi": "10.1111/mms.12211"
+  },
+  {
+   "year": 2015,
+   "first_author": "Marigo et al.",
+   "title": "Genetic diversity and population structure of Synthesium pontoporiae (Digenea, Brachycladiidae) linked to its definitive host stocks, the endangered Franciscana dolphin, Pontoporia blainvillei (Pontoporiidae) off the coast of Brazil and Argentina.",
+   "venue": "Journal of Helminthology",
+   "doi": "10.1017/s0022149x13000540"
+  },
+  {
+   "year": null,
+   "first_author": "Research",
+   "title": "Distribution, population size and IUCN Red Listing of an isolated population of the threatened franciscana",
+   "venue": "",
+   "doi": "10.3354/esr01262"
+  }
+ ]
+}
